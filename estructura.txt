@@ -1,0 +1,11 @@
+Estructura del proyecto
+
+RAEE_Web_Proyecto/
+├── index.html
+├── README.md
+├── estructura.txt
+├── assets/
+├── css/
+│   └── styles.css
+└── js/
+    └── app.js
